@@ -81,7 +81,7 @@ identified in \eqn{STEP2}, execution times for the identification, etc.)
 are stored in the DEGES field (i.e., \code{tcc$DEGES}) as follows:
 
     \item{iteration}{the iteration number \eqn{n} for
-          {the \eqn{STEP1 - (STEP2 - STEP3)_{n}} pipeline}.}
+         \{the \eqn{STEP1 - (STEP2 - STEP3)_{n}} pipeline\}.}
     \item{pipeline}{the DEGES normalization pipeline.}
     \item{threshold}{it stores
           (i) the type of threshold (\code{threshold$type}),

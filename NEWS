@@ -1,3 +1,12 @@
+CHANGES IN VERSION 1.49.2
+-------------------------
+
+    - Added a startup message recommending 'normpatch' package
+      for new DEGES-based normalization workflows.
+      TCC remains available for reproducing existing analyses
+      and for workflows.
+
+
 CHANGES IN VERSION 1.43.4
 -------------------------
 

@@ -1,3 +1,13 @@
+.onAttach <- function(libname, pkgname) {
+    packageStartupMessage(
+        "TCC is retained for reproducing existing workflows.\n",
+        "No further development or compatibility updates are planned.\n\n",
+        "For new DEGES-based normalization workflows, consider using normpatch:\n",
+        "https://github.com/bitdessin/normpatch"
+    )
+}
+
+
 TCC <- setRefClass(
     "TCC",
     fields = list(
