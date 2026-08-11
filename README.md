@@ -4,9 +4,9 @@
 >
 > TCC remains available for reproducing existing workflows.
 > For new DEGES-based normalization workflows,
-> consider using [normpatch](https://github.com/bitdessin/normpatch).
+> consider using [seqpatch](https://github.com/bitdessin/seqpatch).
 >
-> normpatch provides a lightweight and extensible implementation of
+> seqpatch provides a lightweight and extensible implementation of
 > DEGES-based framework.
 > It separates normalization from downstream differential expression testing
 > and supports user-defined normalization and DEG-detection functions.

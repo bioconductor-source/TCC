@@ -2,8 +2,8 @@
     packageStartupMessage(
         "TCC is retained for reproducing existing workflows.\n",
         "No further development or compatibility updates are planned.\n\n",
-        "For new DEGES-based normalization workflows, consider using normpatch:\n",
-        "https://github.com/bitdessin/normpatch"
+        "For new DEGES-based normalization workflows, consider using seqpatch:\n",
+        "https://github.com/bitdessin/seqpatch"
     )
 }
 
